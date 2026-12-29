@@ -82,7 +82,7 @@ h1{font-size:clamp(2.95rem,6.15vw,6.6rem);line-height:.99;letter-spacing:-.022em
 .sv{display:grid;gap:clamp(40px,4.6vw,66px) clamp(20px,2.6vw,36px);grid-template-columns:repeat(12,1fr)}
 .o1,.o4{grid-column:span 7}.o2,.o3{grid-column:span 5}
 .sv img{width:100%;height:clamp(300px,37vw,520px);object-fit:cover;background:var(--pale)}
-.o3 img{object-position:100% 50%}.o4 img{filter:saturate(.5) brightness(1.05)}
+.cr{overflow:hidden}.o3 img{object-position:100% 50%;transform:scale(1.045)}.o4 img{filter:saturate(.5) brightness(1.05)}
 .sv figcaption{margin-top:18px;max-width:31em}
 .sv figcaption p{margin-top:6px;color:var(--mu)}
 
@@ -90,7 +90,7 @@ h1{font-size:clamp(2.95rem,6.15vw,6.6rem);line-height:.99;letter-spacing:-.022em
 .bh{display:grid;grid-template-columns:1fr 1fr;gap:18px clamp(32px,6vw,92px);align-items:end;padding-bottom:clamp(30px,4vw,54px)}
 .bh p{color:var(--mud);max-width:29em;font-size:1.12rem}
 .big{padding-bottom:0}
-.cmp{position:relative;overflow:hidden;height:clamp(420px,54vw,860px);background:#7c4a3d;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
+.cmp{position:relative;overflow:hidden;height:clamp(420px,54vw,min(860px,100svh - 92px));background:#7c4a3d;touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none}
 .cl{position:absolute;inset:0;overflow:hidden}
 .cmp img{position:absolute;max-width:none;pointer-events:none}
 .bar{position:absolute;top:0;bottom:0;width:3px;margin-left:-1.5px;background:#fff}
@@ -171,7 +171,7 @@ summary::after{content:"";flex:none;width:11px;height:11px;border:solid;border-w
 details[open] summary::after{transform:translateY(3px) rotate(225deg)}
 details p{padding:0 44px 24px 0;color:var(--mu);max-width:39em}
 
-.tel{display:block;width:fit-content;font:400 min(13.6vw,11.4rem)/1 var(--d);letter-spacing:-.045em;text-decoration:none;white-space:nowrap;margin:20px 0 0 -.03em}
+.tel{display:block;width:fit-content;font:400 min(13vw,10.8rem)/1.1 var(--d);letter-spacing:-.005em;text-decoration:none;white-space:nowrap;margin:20px 0 0 -.03em}
 .tel:hover{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:.1em}
 .cg{display:grid;grid-template-columns:repeat(3,1fr);gap:36px clamp(32px,5vw,72px);margin-top:clamp(38px,5vw,70px);border-top:1px solid var(--lnd);padding-top:32px}
 .cg h3{font-size:1.45rem;margin-bottom:10px}
@@ -274,7 +274,7 @@ html:not(.js) .seg,html:not(.js) .ln,html:not(.js) #finish{display:none}
  <div class="sv">
   <figure class="o1"><img src="https://luisfamilyconstruction.com/wp-content/uploads/2024/02/2e2a80ad-b4d9-410f-ab68-6c2e8a2f5cd3.jpg" width="1600" height="1200" loading="lazy" alt="Gray stucco house with white corner blocks"><figcaption><h3 data-t="s1">Stucco</h3><p data-t="s1b">New walls, repairs that blend in with the old finish, synthetic stucco (EIFS) and waterproof coatings.</p></figcaption></figure>
   <figure class="o2"><img src="https://luisfamilyconstruction.com/wp-content/uploads/2024/02/2-1-1024x1024.jpg" width="1024" height="1024" loading="lazy" alt="Finished bluestone steps with stone faces"><figcaption><h3 data-t="s2">Stone and steps</h3><p data-t="s2b">Bluestone steps, retaining walls, stone veneer, thin brick and chimney repair.</p></figcaption></figure>
-  <figure class="o3"><img src="https://luisfamilyconstruction.com/wp-content/uploads/2024/02/18.jpg" width="1043" height="811" loading="lazy" alt="Paver walkway with a granite border beside bluestone steps"><figcaption><h3 data-t="s3">Walkways, patios and driveways</h3><p data-t="s3b">Pavers, concrete or gravel, to fit your house and your budget.</p></figcaption></figure>
+  <figure class="o3"><div class="cr"><img src="https://luisfamilyconstruction.com/wp-content/uploads/2024/02/18.jpg" width="1043" height="811" loading="lazy" alt="Paver walkway with a granite border beside bluestone steps"></div><figcaption><h3 data-t="s3">Walkways, patios and driveways</h3><p data-t="s3b">Pavers, concrete or gravel, to fit your house and your budget.</p></figcaption></figure>
   <figure class="o4"><img src="https://luisfamilyconstruction.com/wp-content/uploads/2024/02/15.jpg" width="1600" height="1200" loading="lazy" alt="Commercial building with light walls and dark trim"><figcaption><h3 data-t="s4">Painting</h3><p data-t="s4b">Inside and outside, for homes and commercial buildings.</p></figcaption></figure>
  </div>
 </div></section>
@@ -313,13 +313,13 @@ html:not(.js) .seg,html:not(.js) .ln,html:not(.js) #finish{display:none}
 <section class="sec dk" id="reviews"><div class="w">
  <div class="rv">
   <div class="sc"><b>4.7</b><p><span data-t="r0">out of 5, from 46 Google reviews.</span> <a href="https://www.google.com/maps?cid=1233204659209925431" target="_blank" rel="noopener" data-t="r0b">Read them on Google</a></p></div>
-  <div class="st"><h2 data-t="r1">Rain kept getting through a brick wall in the Bronx</h2><p data-t="r1b">The owner had already tried repointing and waterproofing. Luis and Jose covered the wall in October 2024. After the next winter, he wrote:</p><blockquote data-t="r1q">“I haven’t seen any water anywhere inside the home!!”</blockquote></div>
+  <div class="st"><h2 data-t="r1">Rain kept getting through a brick wall in the Bronx</h2><p data-t="r1b">The owner had already tried repointing and waterproofing. Luis and Jose covered the wall in October 2024. After the next winter, the owner wrote:</p><blockquote data-t="r1q">“I haven’t seen any water anywhere inside the home!!”</blockquote></div>
  </div>
  <ul class="qs">
   <li><blockquote data-t="q1">“The finished wall looks super clean and modern.”</blockquote><p data-t="gr">Google review</p></li>
   <li><blockquote data-t="q2">“We love our new stairs and are extremely happy with the job they did!”</blockquote><p data-t="gr">Google review</p></li>
   <li><blockquote data-t="q3">They “treated my home as if it were their own.”</blockquote><p data-t="gr">Google review</p></li>
-  <li><blockquote data-t="q4">Luis found rot under the paint, rebuilt part of the porch, and “everything was executed perfectly.”</blockquote><p data-t="gr">Google review</p></li>
+  <li><blockquote data-t="q4">Luis found rot while power washing, rebuilt part of the porch, and “everything was executed perfectly.”</blockquote><p data-t="gr">Google review</p></li>
  </ul>
 </div></section>
 
@@ -390,7 +390,7 @@ t0:'Elija un acabado y mueva la luz',t0b:'El estuco se ve distinto según le da 
 t1:'Liso',t1b:'Limpio y moderno, con marcas suaves de la llana.',t2:'Arena',t2b:'Grano fino que disimula las marcas pequeñas.',t3:'Encaje',t3b:'Partes planas sobre una base más áspera.',t4:'Salpicado',t4b:'Se lanza a la pared. Áspero, con sombras marcadas.',
 r0:'de 5, con 46 reseñas en Google.',r0b:'Léalas en Google',
 r1:'La lluvia seguía entrando por una pared de ladrillo en el Bronx',r1b:'El dueño ya había probado con reparar las juntas e impermeabilizar. Luis y José cubrieron la pared en octubre de 2024. Después del siguiente invierno, escribió:',r1q:'«¡No he visto agua en ninguna parte de la casa!»',
-q1:'«La pared terminada se ve muy limpia y moderna».',q2:'«Nos encantan nuestras escaleras nuevas y estamos muy contentos con el trabajo que hicieron».',q3:'«Trataron mi casa como si fuera la suya».',q4:'Luis encontró madera podrida debajo de la pintura, reconstruyó parte del porche y «todo quedó perfecto».',gr:'Reseña de Google, traducida',
+q1:'«La pared terminada se ve muy limpia y moderna».',q2:'«Nos encantan nuestras escaleras nuevas y estamos muy contentos con el trabajo que hicieron».',q3:'«Trataron mi casa como si fuera la suya».',q4:'Luis encontró madera podrida al lavar a presión, reconstruyó parte del porche y «todo quedó perfecto».',gr:'Reseña de Google, traducida',
 k0:'Esta casa Tudor oscura ahora es de ladrillo y estuco color crema',k0b:'Luis quitó el revestimiento viejo y puso ladrillo nuevo y estuco sintético. Todas las fotos de antes y después están en su publicación de Facebook.',k1:'«transformaron por completo la apariencia de nuestra casa Tudor»',k1b:'De la reseña en Google del dueño de una casa Tudor, traducida',k2:'Ver la casa terminada en Facebook',k3:'Abrir la publicación en Facebook',
 m0:'Cuéntele a Luis qué necesita',m1:'¿Qué necesita?',m2:'¿Para cuándo?',m3:'El acabado que eligió',m4:'¿En qué ciudad o pueblo?',m5:'Su mensaje',m6:'Enviar por texto a Luis',m7:'Por correo',m8:'Copiar',m9:'Antes de enviarlo, agregue dos fotos: una de toda la pared y otra de cerca del problema. Aquí no se guarda nada de lo que escriba.',
 a0:'Antes de llamar',a1:'¿Se puede arreglar el estuco agrietado o hay que quitarlo todo?',a1b:'Luis hace las dos cosas. Las reparaciones pequeñas se integran con el acabado que ya tiene, y también puede renovar toda la casa.',a2:'Me entra agua por la pared. ¿Pueden ayudar?',a2b:'Sí. Ponen estuco nuevo y recubrimientos impermeables. Mande una foto de la pared por fuera y otra del daño por dentro.',a3:'¿Tienen licencia y seguro?',a3b:'Sí, las dos cosas.',a4:'¿Dónde trabajan?',a4b:'Están en Mohegan Lake y trabajan en la zona del condado de Westchester. También hay reseñas de Cortlandt Manor, Yorktown Heights, Pound Ridge, Dobbs Ferry y el Bronx.',
@@ -482,7 +482,7 @@ var U='https://luisfamilyconstruction.com/wp-content/uploads/2024/02/';
 (function(){
   var c=$('#cmp'),a=$('#ba'),b=$('#bb0'),cb=$('#cb'),bar=$('#bar'),kn=$('#knob'),X=74,mine=0,drag=0,tl=$('.tg.l',c),tr=$('.tg.r',c);
   var S=pts([.20833,.22222,.79762,.09722,.82887,.53373,.15774,.57341]),Q=pts([.23479,.19455,.83894,.12653,.87598,.53748,.18983,.55365]);
-  function size(){var w=c.clientWidth,h=c.clientHeight,W=Math.max(w,h*4/3),H=W*.75,l=(w-W)/2,t=(h-H)*.1,h2=W*1074/1428;
+  function size(){var w=c.clientWidth,h=c.clientHeight,W=Math.max(w/.94,h/(.75*.935)),H=W*.75,l=lim((w-W)/2,w-.9555*W,-.0155*W),t=Math.max(h-H,-.062*H),h2=W*1074/1428;
     a.style.cssText='left:'+l+'px;top:'+t+'px;width:'+W+'px;height:'+H+'px';
     b.style.cssText='left:'+l+'px;top:'+t+'px;width:'+W+'px;height:'+h2+'px;transform-origin:0 0;transform:'+css(solve(Q.map(function(p){return [p[0]*W,p[1]*h2]}),S.map(function(p){return [p[0]*W,p[1]*H]})))}
   function set(v){X=lim(v,2,98);cb.style.clipPath=cb.style.webkitClipPath='inset(0 '+(100-X)+'% 0 0)';bar.style.left=X+'%';kn.setAttribute('aria-valuenow',Math.round(X));tl.style.opacity=X<20?0:1;tr.style.opacity=X>80?0:1}
